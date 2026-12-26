@@ -14,3 +14,5 @@ permissions:
 jobs:
   app:
     uses: tahuffman1s/rosie-apps/.github/workflows/app.yml@main
+    secrets:
+      STORE_TOKEN: ${{ secrets.STORE_TOKEN }} # starts the store after a release
