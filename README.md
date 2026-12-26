@@ -77,22 +77,22 @@ details (articles, date, size, file) and **Delete** (asked first).
 
 ## Screens
 
-![home](../../docs/screenshots/wiki-home.png)
-![search](../../docs/screenshots/wiki-search.png)
-![article](../../docs/screenshots/wiki-article.png)
-![article-2](../../docs/screenshots/wiki-article-2.png)
-![table](../../docs/screenshots/wiki-table.png)
-![contents](../../docs/screenshots/wiki-contents.png)
-![text](../../docs/screenshots/wiki-text.png)
-![library](../../docs/screenshots/wiki-library.png)
-![places](../../docs/screenshots/wiki-places.png)
-![folder](../../docs/screenshots/wiki-folder.png)
-![catalog](../../docs/screenshots/wiki-catalog.png)
-![edition](../../docs/screenshots/wiki-edition.png)
-![downloading](../../docs/screenshots/wiki-downloading.png)
-![paused](../../docs/screenshots/wiki-paused.png)
-![languages](../../docs/screenshots/wiki-languages.png)
-![offline](../../docs/screenshots/wiki-offline.png)
+![home](docs/screenshots/wiki-home.png)
+![search](docs/screenshots/wiki-search.png)
+![article](docs/screenshots/wiki-article.png)
+![article-2](docs/screenshots/wiki-article-2.png)
+![table](docs/screenshots/wiki-table.png)
+![contents](docs/screenshots/wiki-contents.png)
+![text](docs/screenshots/wiki-text.png)
+![library](docs/screenshots/wiki-library.png)
+![places](docs/screenshots/wiki-places.png)
+![folder](docs/screenshots/wiki-folder.png)
+![catalog](docs/screenshots/wiki-catalog.png)
+![edition](docs/screenshots/wiki-edition.png)
+![downloading](docs/screenshots/wiki-downloading.png)
+![paused](docs/screenshots/wiki-paused.png)
+![languages](docs/screenshots/wiki-languages.png)
+![offline](docs/screenshots/wiki-offline.png)
 
 ## How it works
 
@@ -128,7 +128,7 @@ details (articles, date, size, file) and **Delete** (asked first).
 ```sh
 cargo test -p rosie-wiki
 # A scene in the simulator (scenes are listed in src/ui/demo.rs):
-ROSIE_PLATFORM=sim ROSIE_SIM_SCRIPT=apps/wiki/sim/article.txt ROSIE_SIM_OUT=out.png cargo run -p rosie-wiki
+ROSIE_PLATFORM=sim ROSIE_SIM_SCRIPT=sim/article.txt ROSIE_SIM_OUT=out.png cargo run -p rosie-wiki
 # Against the real servers: list a language and download its smallest edition.
 cargo run --release -p rosie-wiki --example fetch -- eng wikipedia /tmp/wiki
 # Look into a ZIM file, or see an article as blocks or as a page:
@@ -142,3 +142,10 @@ of Kiwix's list; no test needs the network.
 
 The text of Wikipedia is licensed CC BY-SA; each edition carries its own licence line, which
 the app shows at the end of every article.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.

@@ -87,7 +87,7 @@ pub struct UreqTransport {
 const UA: &str = concat!(
     "rosie-wiki/",
     env!("CARGO_PKG_VERSION"),
-    " (+https://github.com/tahuffman1s/rosie-apps)"
+    " (+https://github.com/tahuffman1s/rosie-wiki)"
 );
 
 impl Default for UreqTransport {

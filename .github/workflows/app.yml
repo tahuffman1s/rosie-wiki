@@ -1,0 +1,16 @@
+# Tests and builds the app; on main, a new version in app.toml becomes a release. What it does
+# is in rosie-apps, for every app of Rosie's store alike.
+name: app
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write # the release
+
+jobs:
+  app:
+    uses: tahuffman1s/rosie-apps/.github/workflows/app.yml@main
