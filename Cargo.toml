@@ -1,6 +1,6 @@
 [package]
 name = "rosie-wiki"
-version = "0.2.1"
+version = "0.2.2"
 edition = "2021"
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/tahuffman1s/rosie-wiki"
@@ -14,7 +14,7 @@ name = "wiki"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app = { git = "https://github.com/tahuffman1s/rosie", rev = "f7861f5" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "abc613b42f15" }
 # Same HTTPS stack as Rosie's store and updater (rustls + webpki-roots, certificates verified).
 # gzip: the catalogue is a large XML document that compresses to a tenth of its size.
 ureq = { version = "2", default-features = false, features = ["tls", "gzip"] }

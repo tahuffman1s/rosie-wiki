@@ -149,3 +149,6 @@ A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`)
 released here as `v<version>` by the workflow all of Rosie's apps share
 ([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
 index rosie-apps keeps, takes the latest release from here.
+
+The [Rosie SDK](https://github.com/tahuffman1s/rosie-sdk) is followed by itself (`.github/workflows/sdk.yml`): when a
+part of it that this app uses changes, the app is tested with it and released again.
